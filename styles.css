@@ -128,12 +128,25 @@ header{
   .container .title .content h2 {
     font-size: 1.6rem;
     text-align: center;
-    padding-bottom: 10px;
+    padding-bottom: 20px;
   }
 
   .container .title .content span{
     font-size: 1.6rem;
     text-align: center;
+  }
+  .container .title .content .btn-home {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: var(--mainn-color);
+    color: #FFFFFF;
+  }
+
+  .container .title .content .btn-home:hover{
+    opacity: 0.7;
+    background-color: var(--forth-color) ;
   }
 
 /* About */
@@ -456,13 +469,28 @@ header{
       .container .title .content h2 {
         font-size: 1.1rem;
         text-align: center;
-        padding-bottom: 10px;
+        padding-bottom: 20px;
       }
     
       .container .title .content span{
         font-size: 1.4rem;
         text-align: center;
       }
+
+      .container .title .content .btn-home {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: var(--mainn-color);
+        color: #FFFFFF;
+      }
+    
+      .container .title .content .btn-home:hover{
+        opacity: 0.7;
+        background-color: var(--forth-color) ;
+      }
+      
       .about .row .content .title{
         font-size:2.2rem;
         color: var(--main-color);
@@ -545,12 +573,28 @@ header{
         font-size: 1.1rem;
         text-align: center;
         padding-bottom: 10px;
+        padding: 20px;
       }
     
       .container .title .content span{
         font-size: 1.4rem;
         text-align: center;
       }
+
+      .container .title .content .btn-home {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: var(--mainn-color);
+        color: #FFFFFF;
+      }
+    
+      .container .title .content .btn-home:hover{
+        opacity: 0.7;
+        background-color: var(--forth-color) ;
+      }
+      
       .about .row .content .title{
         font-size:2.2rem;
         color: var(--main-color);
@@ -589,5 +633,8 @@ header{
         font-size: 1rem;
         padding:1rem 0;
         text-align: justify;
+      }
+      .contact .links a{
+        font-size: 0.6rem;
       }
 }
